@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu du Réveillon du Nouvel An</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #0d0d26; /* Bleu nuit profond */
+            color: #E0B973; /* Or pâle */
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            line-height: 1.6;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif; /* Police élégante pour le titre */
+            color: #FFD700; /* Or vif */
+            font-size: 3em;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.4); /* Fond semi-transparent pour les sections */
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.7);
+        }
+        .menu-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: rgba(13, 13, 38, 0.6); /* Fond légèrement plus clair pour les sections individuelles */
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease-in-out;
+        }
+        .menu-section:hover {
+            transform: translateY(-5px);
+        }
+        .menu-section h2 {
+            font-family: 'Playfair Display', serif;
+            color: #FFD700;
+            font-size: 2.5em;
+            border-bottom: 2px solid #FFD700;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+        }
+        .menu-item {
+            margin-bottom: 15px;
+        }
+        .menu-item strong {
+            color: #FFFFFF; /* Blanc pour les noms de plats/boissons */
+            font-size: 1.2em;
+        }
+        .menu-item span {
+            display: block;
+            font-size: 0.9em;
+            color: #E0B973; /* Or pâle pour les descriptions */
+        }
+        .image-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .image-container img {
+            width: 100%; /* S'adapte à la largeur du conteneur sur mobile */
+            max-width: 350px; /* Taille maximale pour les images */
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease-in-out;
+        }
+        .image-container img:hover {
+            transform: scale(1.03);
+        }
+        footer {
+            margin-top: 50px;
+            font-size: 0.8em;
+            color: #777;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            .menu-section h2 {
+                font-size: 2em;
+            }
+            .image-container img {
+                max-width: 90%; /* Pour une meilleure adaptabilité sur de petits écrans */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🥂 Menu du Réveillon du Nouvel An 🥂</h1>
+
+        <p>Préparez vos papilles pour une soirée mémorable ! Voici un aperçu de ce qui vous attend.</p>
+
+        <div class="image-container">
+            <img src="./cocktails.png" alt="Cocktails" loading="lazy">
+            <img src="./classique2.png" alt="Classiques" loading="lazy">
+            <img src="./shots.png" alt="Shots" loading="lazy">
+            <img src="./classique.png" alt="Classique Shots" loading="lazy">
+            <img src="./alcools.png" alt="Alcools" loading="lazy">
+            <img src="./soft.png" alt="Softs" loading="lazy">
+        </div>
+
+        <p style="margin-top: 40px; font-size: 1.1em;">
+            Nous avons hâte de célébrer cette nouvelle année avec vous !
+        </p>
+
+        <footer>
+            <p>*À consommer avec modération. On l'encule (Spécial Black Out)! Au pire, on sait pas tout. C'est toi le chef, je suis ta pute !! On donne, je m'exécute !!</p>
+        </footer>
+    </div>
+
+</body>
+</html>
